@@ -19,7 +19,6 @@
 /doc/*.toc
 /doc/_*.xml
 /doc/manual.pdf
-/doc/title.xml
 
 /tmp/
 /gh-pages/
