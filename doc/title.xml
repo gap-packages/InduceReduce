@@ -1,0 +1,21 @@
+<TitlePage>
+    <Title>The &InduceReduce; Package</Title>
+    <Version>Version &VERSION;</Version>
+    <Date>&RELEASEDATE;</Date>
+    <Author>Jonathan Gruber
+        <Email>jonathan.gruber@fau.de</Email>
+    </Author>
+
+        <Copyright>
+    <Index>License</Index>
+    &copyright; 2018 by Jonathan Gruber<P/>
+    The &InduceReduce; package is free software;
+    you can redistribute it and/or modify it under the terms of the
+    <URL Text="GNU General Public License">https://www.fsf.org/licenses/gpl.html</URL>
+    as published by the Free Software Foundation; either version 3 of the License,
+    or (at your option) any later version.
+</Copyright>
+<Acknowledgements>
+    I would like to thank Gunter Malle both for teaching me the theory behind the algorithm which is implemented in the program and for suggesting to make it a &GAP; package.
+</Acknowledgements>
+</TitlePage>
