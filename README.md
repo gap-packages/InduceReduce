@@ -1,7 +1,7 @@
 # The GAP 4 package `InduceReduce'
 
 The package "InduceReduce" provides an implementation of Unger's algorithm for
-computing the table of ordinary irreducile characters of a finite group. The
+computing the table of ordinary irreducible characters of a finite group. The
 algorithm works by inducing characters from suitably chosen elementary
 subgroups and finding an orthogonal basis of the resulting lattice of
 characters by LLL lattice reduction.
